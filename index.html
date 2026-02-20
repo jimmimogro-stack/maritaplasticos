@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Plásticos Marita - Control de Inventario</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>Plásticos Marita</h1>
+            <p class="slogan">"Soluciones duraderas para tu hogar y negocio"</p>
+            <nav>
+                <ul>
+                    <li><a href="#inicio">Inicio</a></li>
+                    <li class="dropdown">
+                        Productos
+                        <ul class="submenu">
+                            <li><a href="#" onclick="filtrarProductos('Desechables')">Desechables</a></li>
+                            <li><a href="#" onclick="filtrarProductos('Embalaje')">Embalaje</a></li>
+                            <li><a href="#" onclick="filtrarProductos('Hogar')">Línea Hogar</a></li>
+                            <li><a href="#" onclick="filtrarProductos('Industrial')">Línea Industrial</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="#nosotros">Quiénes Somos</a></li>
+                    <li><a href="#ofrecemos">Qué Ofrecemos</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section id="nosotros" class="section">
+        <div class="container">
+            <h2>Quiénes Somos</h2>
+            <p>En Plásticos Marita somos una empresa con experiencia en la distribución de productos plásticos de alta calidad. Nos comprometemos a proporcionar soluciones innovadoras y confiables para satisfacer las necesidades de nuestros clientes.</p>
+        </div>
+    </section>
+
+    <section id="ofrecemos" class="section">
+        <div class="container">
+            <h2>Qué Ofrecemos</h2>
+            <p>Contamos con un amplio catálogo de productos plásticos para diversos sectores: desechables, embalaje, artículos para el hogar e industria. Todos nuestros productos cumplen con estándares de calidad.</p>
+        </div>
+    </section>
+
+    <section id="productos" class="section">
+        <div class="container">
+            <h2>Nuestros Productos</h2>
+            <div id="productos-container" class="productos-grid">
+                <!-- Los productos se cargarán aquí desde Google Sheets -->
+            </div>
+        </div>
+    </section>
+
+    <section id="contacto" class="section">
+        <div class="container">
+            <h2>Contacto</h2>
+            <p>¿Necesitas información? Contáctanos directamente por WhatsApp</p>
+        </div>
+    </section>
+
+    <a href="https://wa.me/593989219633?text=Hola%20Plásticos%20Marita,%20me%20gustaría%20conocer%20más%20sobre%20sus%20productos" class="btn-whatsapp" target="_blank">
+        💬 WhatsApp
+    </a>
+
+    <footer>
+        <p>&copy; 2024 Plásticos Marita. Todos los derechos reservados.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
